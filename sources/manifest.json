@@ -1,0 +1,17 @@
+{
+  "edition": "pilot",
+  "chapters": [
+    {
+      "id": "01.01",
+      "title": "01.01 — Seguridad y protección personal",
+      "status": "preliminary",
+      "figures": [
+        "01.01-F01.svg",
+        "01.01-F02.svg",
+        "01.01-F03.svg",
+        "01.01-F04.svg",
+        "01.01-F05.svg"
+      ]
+    }
+  ]
+}
