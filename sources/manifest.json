@@ -1611,8 +1611,8 @@
       "id": "12.02",
       "title": "12.02 — Aislar acústicamente",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "12.02-F01"
@@ -1622,8 +1622,8 @@
       "id": "12.03",
       "title": "12.03 — Revestir paredes, suelos y techos",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "12.03-F01"
