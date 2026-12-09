@@ -1,16 +1,1753 @@
 {
-  "edition": "pilot",
+  "edition": "preliminary-reading",
+  "date": "2026-12-09",
+  "total_chapters": 178,
   "chapters": [
     {
       "id": "01.01",
       "title": "01.01 — Seguridad y protección personal",
+      "volume": "Fundamentos del bricolaje",
       "status": "preliminary",
+      "version": "0.2",
       "figures": [
         "01.01-F01.svg",
         "01.01-F02.svg",
         "01.01-F03.svg",
         "01.01-F04.svg",
         "01.01-F05.svg"
+      ],
+      "pending_figures": []
+    },
+    {
+      "id": "01.02",
+      "title": "01.02 — Medir y marcar",
+      "volume": "Fundamentos del bricolaje",
+      "status": "preliminary",
+      "version": "0.3",
+      "figures": [],
+      "pending_figures": [
+        "01.02-F01",
+        "01.02-F02",
+        "01.02-F03",
+        "01.02-F04",
+        "01.02-F05",
+        "01.02-F06",
+        "01.02-F07"
+      ]
+    },
+    {
+      "id": "01.03",
+      "title": "01.03 — Sujetar e inmovilizar piezas",
+      "volume": "Fundamentos del bricolaje",
+      "status": "preliminary",
+      "version": "0.3",
+      "figures": [],
+      "pending_figures": [
+        "01.03-F01",
+        "01.03-F02",
+        "01.03-F03",
+        "01.03-F04",
+        "01.03-F05"
+      ]
+    },
+    {
+      "id": "01.04",
+      "title": "01.04 — Nivelar, alinear y escuadrar",
+      "volume": "Fundamentos del bricolaje",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "01.04-F01",
+        "01.04-F02",
+        "01.04-F03",
+        "01.04-F04"
+      ]
+    },
+    {
+      "id": "01.05",
+      "title": "01.05 — Interpretar medidas y especificaciones",
+      "volume": "Fundamentos del bricolaje",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "01.05-F01",
+        "01.05-F02",
+        "01.05-F03",
+        "01.05-F04"
+      ]
+    },
+    {
+      "id": "01.06",
+      "title": "01.06 — Identificar materiales",
+      "volume": "Fundamentos del bricolaje",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "01.06-F01",
+        "01.06-F02",
+        "01.06-F03",
+        "01.06-F04",
+        "01.06-F05"
+      ]
+    },
+    {
+      "id": "01.07",
+      "title": "01.07 — Organizar un espacio de trabajo",
+      "volume": "Fundamentos del bricolaje",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "01.07-F01",
+        "01.07-F02",
+        "01.07-F03",
+        "01.07-F04",
+        "01.07-F05"
+      ]
+    },
+    {
+      "id": "01.08",
+      "title": "01.08 — Seleccionar, mantener y almacenar herramientas",
+      "volume": "Fundamentos del bricolaje",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "01.08-F01",
+        "01.08-F02",
+        "01.08-F03",
+        "01.08-F04",
+        "01.08-F05",
+        "01.08-F06"
+      ]
+    },
+    {
+      "id": "02.01",
+      "title": "02.01 — Madera maciza",
+      "volume": "Materiales",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "02.01-F01",
+        "02.01-F02",
+        "02.01-F03",
+        "02.01-F04"
+      ]
+    },
+    {
+      "id": "02.02",
+      "title": "02.02 — Contrachapado, MDF, OSB y aglomerado",
+      "volume": "Materiales",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "02.02-F01",
+        "02.02-F02",
+        "02.02-F03",
+        "02.02-F04"
+      ]
+    },
+    {
+      "id": "02.03",
+      "title": "02.03 — Hierro y acero",
+      "volume": "Materiales",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "02.03-F01",
+        "02.03-F02",
+        "02.03-F03",
+        "02.03-F04"
+      ]
+    },
+    {
+      "id": "02.04",
+      "title": "02.04 — Aluminio y otros metales",
+      "volume": "Materiales",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "02.04-F01",
+        "02.04-F02",
+        "02.04-F03",
+        "02.04-F04"
+      ]
+    },
+    {
+      "id": "02.05",
+      "title": "02.05 — Plásticos y materiales impresos en 3D",
+      "volume": "Materiales",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "02.05-F01",
+        "02.05-F02",
+        "02.05-F03",
+        "02.05-F04"
+      ]
+    },
+    {
+      "id": "02.06",
+      "title": "02.06 — Goma y silicona",
+      "volume": "Materiales",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "02.06-F01",
+        "02.06-F02",
+        "02.06-F03",
+        "02.06-F04"
+      ]
+    },
+    {
+      "id": "02.07",
+      "title": "02.07 — Vidrio y cerámica",
+      "volume": "Materiales",
+      "status": "preliminary",
+      "version": "0.3",
+      "figures": [],
+      "pending_figures": [
+        "02.07-F01",
+        "02.07-F02",
+        "02.07-F03",
+        "02.07-F04"
+      ]
+    },
+    {
+      "id": "02.08",
+      "title": "02.08 — Hormigón, ladrillo y yeso",
+      "volume": "Materiales",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "02.08-F01",
+        "02.08-F02",
+        "02.08-F03",
+        "02.08-F04"
+      ]
+    },
+    {
+      "id": "02.09",
+      "title": "02.09 — Tejidos, espumas y aislantes",
+      "volume": "Materiales",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "02.09-F01",
+        "02.09-F02",
+        "02.09-F03",
+        "02.09-F04"
+      ]
+    },
+    {
+      "id": "02.10",
+      "title": "02.10 — Materiales compuestos",
+      "volume": "Materiales",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "02.10-F01",
+        "02.10-F02",
+        "02.10-F03",
+        "02.10-F04"
+      ]
+    },
+    {
+      "id": "03.01",
+      "title": "03.01 — Cortar",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.01-F01",
+        "03.01-F02",
+        "03.01-F03",
+        "03.01-F04"
+      ]
+    },
+    {
+      "id": "03.02",
+      "title": "03.02 — Serrar",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.02-F01",
+        "03.02-F02",
+        "03.02-F03",
+        "03.02-F04"
+      ]
+    },
+    {
+      "id": "03.03",
+      "title": "03.03 — Taladrar",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.03-F01",
+        "03.03-F02",
+        "03.03-F03",
+        "03.03-F04"
+      ]
+    },
+    {
+      "id": "03.04",
+      "title": "03.04 — Agrandar agujeros",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.3",
+      "figures": [],
+      "pending_figures": [
+        "03.04-F01",
+        "03.04-F02",
+        "03.04-F03",
+        "03.04-F04"
+      ]
+    },
+    {
+      "id": "03.05",
+      "title": "03.05 — Avellanar",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.05-F01",
+        "03.05-F02",
+        "03.05-F03",
+        "03.05-F04"
+      ]
+    },
+    {
+      "id": "03.06",
+      "title": "03.06 — Fresar",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.06-F01",
+        "03.06-F02",
+        "03.06-F03",
+        "03.06-F04"
+      ]
+    },
+    {
+      "id": "03.07",
+      "title": "03.07 — Limar y desbarbar",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.07-F01",
+        "03.07-F02",
+        "03.07-F03",
+        "03.07-F04"
+      ]
+    },
+    {
+      "id": "03.08",
+      "title": "03.08 — Lijar",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.08-F01",
+        "03.08-F02",
+        "03.08-F03",
+        "03.08-F04"
+      ]
+    },
+    {
+      "id": "03.09",
+      "title": "03.09 — Pulir",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.09-F01",
+        "03.09-F02",
+        "03.09-F03",
+        "03.09-F04"
+      ]
+    },
+    {
+      "id": "03.10",
+      "title": "03.10 — Doblar y curvar",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.10-F01",
+        "03.10-F02",
+        "03.10-F03",
+        "03.10-F04"
+      ]
+    },
+    {
+      "id": "03.11",
+      "title": "03.11 — Roscar",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.11-F01",
+        "03.11-F02",
+        "03.11-F03",
+        "03.11-F04"
+      ]
+    },
+    {
+      "id": "03.12",
+      "title": "03.12 — Moldear mediante calor",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.12-F01",
+        "03.12-F02",
+        "03.12-F03",
+        "03.12-F04"
+      ]
+    },
+    {
+      "id": "03.13",
+      "title": "03.13 — Reparar agujeros y deformaciones",
+      "volume": "Mecanizado y transformación",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "03.13-F01",
+        "03.13-F02",
+        "03.13-F03",
+        "03.13-F04"
+      ]
+    },
+    {
+      "id": "04.01",
+      "title": "04.01 — Atornillar y desatornillar",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "04.01-F01",
+        "04.01-F02",
+        "04.01-F03",
+        "04.01-F04",
+        "04.01-F05",
+        "04.01-F06",
+        "04.01-F07",
+        "04.01-F08",
+        "04.01-F09",
+        "04.01-F10",
+        "04.01-F11",
+        "04.01-F12"
+      ]
+    },
+    {
+      "id": "04.02",
+      "title": "04.02 — Unir mediante pernos y tuercas",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "04.02-F01",
+        "04.02-F02",
+        "04.02-F03",
+        "04.02-F04",
+        "04.02-F05",
+        "04.02-F06"
+      ]
+    },
+    {
+      "id": "04.03",
+      "title": "04.03 — Clavar y grapar",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "04.03-F01",
+        "04.03-F02",
+        "04.03-F03",
+        "04.03-F04"
+      ]
+    },
+    {
+      "id": "04.04",
+      "title": "04.04 — Remachar",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "04.04-F01",
+        "04.04-F02",
+        "04.04-F03",
+        "04.04-F04"
+      ]
+    },
+    {
+      "id": "04.05",
+      "title": "04.05 — Instalar tacos y anclajes",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "04.05-F01",
+        "04.05-F02",
+        "04.05-F03",
+        "04.05-F04"
+      ]
+    },
+    {
+      "id": "04.06",
+      "title": "04.06 — Instalar insertos roscados",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "04.06-F01",
+        "04.06-F02",
+        "04.06-F03",
+        "04.06-F04"
+      ]
+    },
+    {
+      "id": "04.07",
+      "title": "04.07 — Fijar mediante abrazaderas",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "04.07-F01",
+        "04.07-F02",
+        "04.07-F03",
+        "04.07-F04"
+      ]
+    },
+    {
+      "id": "04.08",
+      "title": "04.08 — Unir mediante perfiles y escuadras",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.3",
+      "figures": [],
+      "pending_figures": [
+        "04.08-F01",
+        "04.08-F02",
+        "04.08-F03",
+        "04.08-F04"
+      ]
+    },
+    {
+      "id": "04.09",
+      "title": "04.09 — Instalar bisagras, cierres y guías",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.3",
+      "figures": [],
+      "pending_figures": [
+        "04.09-F01",
+        "04.09-F02",
+        "04.09-F03",
+        "04.09-F04"
+      ]
+    },
+    {
+      "id": "04.10",
+      "title": "04.10 — Aplicar pares de apriete",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "04.10-F01",
+        "04.10-F02",
+        "04.10-F03",
+        "04.10-F04"
+      ]
+    },
+    {
+      "id": "04.11",
+      "title": "04.11 — Evitar el aflojamiento por vibraciones",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "04.11-F01",
+        "04.11-F02",
+        "04.11-F03",
+        "04.11-F04"
+      ]
+    },
+    {
+      "id": "04.12",
+      "title": "04.12 — Extraer tornillos dañados o bloqueados",
+      "volume": "Uniones y fijaciones mecánicas",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "04.12-F01",
+        "04.12-F02",
+        "04.12-F03",
+        "04.12-F04"
+      ]
+    },
+    {
+      "id": "05.01",
+      "title": "05.01 — Preparar superficies para pegar",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "05.01-F01",
+        "05.01-F02",
+        "05.01-F03",
+        "05.01-F04"
+      ]
+    },
+    {
+      "id": "05.02",
+      "title": "05.02 — Pegar con cianoacrilato",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.3",
+      "figures": [],
+      "pending_figures": [
+        "05.02-F01",
+        "05.02-F02",
+        "05.02-F03",
+        "05.02-F04"
+      ]
+    },
+    {
+      "id": "05.03",
+      "title": "05.03 — Pegar con epoxy bicomponente",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "05.03-F01",
+        "05.03-F02",
+        "05.03-F03",
+        "05.03-F04"
+      ]
+    },
+    {
+      "id": "05.04",
+      "title": "05.04 — Pegar con adhesivos de contacto",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "05.04-F01",
+        "05.04-F02",
+        "05.04-F03",
+        "05.04-F04"
+      ]
+    },
+    {
+      "id": "05.05",
+      "title": "05.05 — Pegar con cola para madera",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "05.05-F01",
+        "05.05-F02",
+        "05.05-F03",
+        "05.05-F04"
+      ]
+    },
+    {
+      "id": "05.06",
+      "title": "05.06 — Pegar con adhesivos de montaje",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "05.06-F01",
+        "05.06-F02",
+        "05.06-F03",
+        "05.06-F04"
+      ]
+    },
+    {
+      "id": "05.07",
+      "title": "05.07 — Pegar mediante calor",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.3",
+      "figures": [],
+      "pending_figures": [
+        "05.07-F01",
+        "05.07-F02",
+        "05.07-F03",
+        "05.07-F04"
+      ]
+    },
+    {
+      "id": "05.08",
+      "title": "05.08 — Utilizar cintas adhesivas técnicas",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "05.08-F01",
+        "05.08-F02",
+        "05.08-F03",
+        "05.08-F04"
+      ]
+    },
+    {
+      "id": "05.09",
+      "title": "05.09 — Sellar con silicona",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "05.09-F01",
+        "05.09-F02",
+        "05.09-F03",
+        "05.09-F04"
+      ]
+    },
+    {
+      "id": "05.10",
+      "title": "05.10 — Sellar con poliuretano, polímeros MS y butilo",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "05.10-F01",
+        "05.10-F02",
+        "05.10-F03",
+        "05.10-F04"
+      ]
+    },
+    {
+      "id": "05.11",
+      "title": "05.11 — Rellenar grietas y reconstruir piezas",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "05.11-F01",
+        "05.11-F02",
+        "05.11-F03",
+        "05.11-F04"
+      ]
+    },
+    {
+      "id": "05.12",
+      "title": "05.12 — Despegar y eliminar residuos",
+      "volume": "Adhesivos y sellado",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "05.12-F01",
+        "05.12-F02",
+        "05.12-F03",
+        "05.12-F04"
+      ]
+    },
+    {
+      "id": "06.01",
+      "title": "06.01 — Limpiar y desengrasar",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "06.01-F01",
+        "06.01-F02"
+      ]
+    },
+    {
+      "id": "06.02",
+      "title": "06.02 — Eliminar pintura antigua",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "06.02-F01"
+      ]
+    },
+    {
+      "id": "06.03",
+      "title": "06.03 — Eliminar óxido",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "06.03-F01"
+      ]
+    },
+    {
+      "id": "06.04",
+      "title": "06.04 — Enmascarar",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "06.04-F01"
+      ]
+    },
+    {
+      "id": "06.05",
+      "title": "06.05 — Enmasillar",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "06.05-F01"
+      ]
+    },
+    {
+      "id": "06.06",
+      "title": "06.06 — Aplicar imprimación",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "06.06-F01"
+      ]
+    },
+    {
+      "id": "06.07",
+      "title": "06.07 — Pintar con brocha y rodillo",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "06.07-F01"
+      ]
+    },
+    {
+      "id": "06.08",
+      "title": "06.08 — Pintar con aerosol",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "06.08-F01"
+      ]
+    },
+    {
+      "id": "06.09",
+      "title": "06.09 — Pintar con pistola",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "06.09-F01"
+      ]
+    },
+    {
+      "id": "06.10",
+      "title": "06.10 — Barnizar y lacar",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "06.10-F01"
+      ]
+    },
+    {
+      "id": "06.11",
+      "title": "06.11 — Proteger contra la corrosión",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "06.11-F01"
+      ]
+    },
+    {
+      "id": "06.12",
+      "title": "06.12 — Corregir defectos de pintura",
+      "volume": "Pintura y tratamiento de superficies",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "06.12-F01"
+      ]
+    },
+    {
+      "id": "07.01",
+      "title": "07.01 — Diseñar y dimensionar estructuras",
+      "volume": "Carpintería y estructuras",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "07.01-F01"
+      ]
+    },
+    {
+      "id": "07.02",
+      "title": "07.02 — Construir marcos y bastidores",
+      "volume": "Carpintería y estructuras",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "07.02-F01"
+      ]
+    },
+    {
+      "id": "07.03",
+      "title": "07.03 — Unir tableros",
+      "volume": "Carpintería y estructuras",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "07.03-F01"
+      ]
+    },
+    {
+      "id": "07.04",
+      "title": "07.04 — Construir cajas y cajones",
+      "volume": "Carpintería y estructuras",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "07.04-F01"
+      ]
+    },
+    {
+      "id": "07.05",
+      "title": "07.05 — Construir estanterías",
+      "volume": "Carpintería y estructuras",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "07.05-F01"
+      ]
+    },
+    {
+      "id": "07.06",
+      "title": "07.06 — Instalar puertas y tapas",
+      "volume": "Carpintería y estructuras",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "07.06-F01"
+      ]
+    },
+    {
+      "id": "07.07",
+      "title": "07.07 — Instalar guías y mecanismos deslizantes",
+      "volume": "Carpintería y estructuras",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "07.07-F01"
+      ]
+    },
+    {
+      "id": "07.08",
+      "title": "07.08 — Reforzar estructuras",
+      "volume": "Carpintería y estructuras",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "07.08-F01"
+      ]
+    },
+    {
+      "id": "07.09",
+      "title": "07.09 — Trabajar con perfiles modulares de aluminio",
+      "volume": "Carpintería y estructuras",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "07.09-F01"
+      ]
+    },
+    {
+      "id": "07.10",
+      "title": "07.10 — Reparar muebles y estructuras",
+      "volume": "Carpintería y estructuras",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "07.10-F01"
+      ]
+    },
+    {
+      "id": "08.01",
+      "title": "08.01 — Comprender voltaje, corriente, potencia y resistencia",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "08.01-F01"
+      ]
+    },
+    {
+      "id": "08.02",
+      "title": "08.02 — Medir con un multímetro",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "08.02-F01"
+      ]
+    },
+    {
+      "id": "08.03",
+      "title": "08.03 — Dimensionar cables",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "08.03-F01"
+      ]
+    },
+    {
+      "id": "08.04",
+      "title": "08.04 — Cortar y pelar cables",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "08.04-F01"
+      ]
+    },
+    {
+      "id": "08.05",
+      "title": "08.05 — Crimpar terminales",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "08.05-F01"
+      ]
+    },
+    {
+      "id": "08.06",
+      "title": "08.06 — Empalmar cables",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "08.06-F01"
+      ]
+    },
+    {
+      "id": "08.07",
+      "title": "08.07 — Soldar con estaño",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "08.07-F01"
+      ]
+    },
+    {
+      "id": "08.08",
+      "title": "08.08 — Aislar conexiones",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "08.08-F01"
+      ]
+    },
+    {
+      "id": "08.09",
+      "title": "08.09 — Instalar conectores desmontables",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "08.09-F01"
+      ]
+    },
+    {
+      "id": "08.10",
+      "title": "08.10 — Instalar fusibles",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "08.10-F01"
+      ]
+    },
+    {
+      "id": "08.11",
+      "title": "08.11 — Instalar interruptores y relés",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "08.11-F01"
+      ]
+    },
+    {
+      "id": "08.12",
+      "title": "08.12 — Distribuir alimentación eléctrica",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "08.12-F01"
+      ]
+    },
+    {
+      "id": "08.13",
+      "title": "08.13 — Convertir tensiones DC-DC",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "08.13-F01"
+      ]
+    },
+    {
+      "id": "08.14",
+      "title": "08.14 — Instalar baterías y sistemas de carga",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "08.14-F01"
+      ]
+    },
+    {
+      "id": "08.15",
+      "title": "08.15 — Instalar canaletas y proteger cableado",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "08.15-F01"
+      ]
+    },
+    {
+      "id": "08.16",
+      "title": "08.16 — Diagnosticar fallos eléctricos",
+      "volume": "Electricidad DC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "08.16-F01"
+      ]
+    },
+    {
+      "id": "09.01",
+      "title": "09.01 — Comprender la electricidad a 230 V",
+      "volume": "Electricidad AC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "09.01-F01"
+      ]
+    },
+    {
+      "id": "09.02",
+      "title": "09.02 — Identificar cables y conductores",
+      "volume": "Electricidad AC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "09.02-F01"
+      ]
+    },
+    {
+      "id": "09.03",
+      "title": "09.03 — Comprender la toma de tierra",
+      "volume": "Electricidad AC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "09.03-F01"
+      ]
+    },
+    {
+      "id": "09.04",
+      "title": "09.04 — Comprender las protecciones eléctricas",
+      "volume": "Electricidad AC",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "09.04-F01"
+      ]
+    },
+    {
+      "id": "09.05",
+      "title": "09.05 — Seleccionar enchufes y alargadores",
+      "volume": "Electricidad AC",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "09.05-F01"
+      ]
+    },
+    {
+      "id": "09.06",
+      "title": "09.06 — Calcular cargas y consumos",
+      "volume": "Electricidad AC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "09.06-F01"
+      ]
+    },
+    {
+      "id": "09.07",
+      "title": "09.07 — Utilizar inversores y estaciones de energía",
+      "volume": "Electricidad AC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "09.07-F01"
+      ]
+    },
+    {
+      "id": "09.08",
+      "title": "09.08 — Identificar trabajos reservados a profesionales",
+      "volume": "Electricidad AC",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "09.08-F01"
+      ]
+    },
+    {
+      "id": "10.01",
+      "title": "10.01 — Identificar los sistemas de un vehículo",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.01-F01"
+      ]
+    },
+    {
+      "id": "10.02",
+      "title": "10.02 — Elevar y asegurar un vehículo",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "10.02-F01"
+      ]
+    },
+    {
+      "id": "10.03",
+      "title": "10.03 — Desmontar y montar componentes",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.03-F01"
+      ]
+    },
+    {
+      "id": "10.04",
+      "title": "10.04 — Trabajar con tornillería automotriz",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.04-F01"
+      ]
+    },
+    {
+      "id": "10.05",
+      "title": "10.05 — Lubricar mecanismos",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.05-F01"
+      ]
+    },
+    {
+      "id": "10.06",
+      "title": "10.06 — Limpiar componentes mecánicos",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.06-F01"
+      ]
+    },
+    {
+      "id": "10.07",
+      "title": "10.07 — Revisar y sustituir fluidos",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.07-F01"
+      ]
+    },
+    {
+      "id": "10.08",
+      "title": "10.08 — Sustituir filtros",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.08-F01"
+      ]
+    },
+    {
+      "id": "10.09",
+      "title": "10.09 — Revisar correas y manguitos",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.09-F01"
+      ]
+    },
+    {
+      "id": "10.10",
+      "title": "10.10 — Revisar ruedas y neumáticos",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.10-F01"
+      ]
+    },
+    {
+      "id": "10.11",
+      "title": "10.11 — Trabajar con juntas y retenes",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.2",
+      "figures": [],
+      "pending_figures": [
+        "10.11-F01"
+      ]
+    },
+    {
+      "id": "10.12",
+      "title": "10.12 — Diagnosticar fugas, ruidos y vibraciones",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.12-F01"
+      ]
+    },
+    {
+      "id": "10.13",
+      "title": "10.13 — Comprender los sistemas mecánicos críticos",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.13-F01"
+      ]
+    },
+    {
+      "id": "10.14",
+      "title": "10.14 — Interpretar manuales de taller y despieces",
+      "volume": "Mecánica automotriz",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "10.14-F01"
+      ]
+    },
+    {
+      "id": "11.01",
+      "title": "11.01 — Identificar elementos de carrocería",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.01-F01"
+      ]
+    },
+    {
+      "id": "11.02",
+      "title": "11.02 — Desmontar revestimientos interiores",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.02-F01"
+      ]
+    },
+    {
+      "id": "11.03",
+      "title": "11.03 — Perforar chapa de carrocería",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.03-F01"
+      ]
+    },
+    {
+      "id": "11.04",
+      "title": "11.04 — Instalar accesorios sobre chapa",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.04-F01"
+      ]
+    },
+    {
+      "id": "11.05",
+      "title": "11.05 — Instalar tuercas remachables",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.05-F01"
+      ]
+    },
+    {
+      "id": "11.06",
+      "title": "11.06 — Pasar cables a través de carrocería",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.06-F01"
+      ]
+    },
+    {
+      "id": "11.07",
+      "title": "11.07 — Instalar accesorios exteriores",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.07-F01"
+      ]
+    },
+    {
+      "id": "11.08",
+      "title": "11.08 — Instalar bacas y soportes",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.08-F01"
+      ]
+    },
+    {
+      "id": "11.09",
+      "title": "11.09 — Instalar cámaras, antenas y sensores",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.09-F01"
+      ]
+    },
+    {
+      "id": "11.10",
+      "title": "11.10 — Reparar daños superficiales",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.10-F01"
+      ]
+    },
+    {
+      "id": "11.11",
+      "title": "11.11 — Tratar óxido y proteger cavidades",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.11-F01"
+      ]
+    },
+    {
+      "id": "11.12",
+      "title": "11.12 — Impermeabilizar instalaciones",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.12-F01"
+      ]
+    },
+    {
+      "id": "11.13",
+      "title": "11.13 — Comprender homologaciones e inspecciones técnicas",
+      "volume": "Carrocería y accesorios",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "11.13-F01"
+      ]
+    },
+    {
+      "id": "12.01",
+      "title": "12.01 — Aislar térmicamente",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.01-F01"
+      ]
+    },
+    {
+      "id": "12.02",
+      "title": "12.02 — Aislar acústicamente",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.02-F01"
+      ]
+    },
+    {
+      "id": "12.03",
+      "title": "12.03 — Revestir paredes, suelos y techos",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.03-F01"
+      ]
+    },
+    {
+      "id": "12.04",
+      "title": "12.04 — Instalar mobiliario",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.04-F01"
+      ]
+    },
+    {
+      "id": "12.05",
+      "title": "12.05 — Asegurar cargas y objetos",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.05-F01"
+      ]
+    },
+    {
+      "id": "12.06",
+      "title": "12.06 — Instalar sistemas de ventilación",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.06-F01"
+      ]
+    },
+    {
+      "id": "12.07",
+      "title": "12.07 — Instalar sistemas de calefacción",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.07-F01"
+      ]
+    },
+    {
+      "id": "12.08",
+      "title": "12.08 — Instalar sistemas solares",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.08-F01"
+      ]
+    },
+    {
+      "id": "12.09",
+      "title": "12.09 — Instalar sistemas de almacenamiento energético",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.09-F01"
+      ]
+    },
+    {
+      "id": "12.10",
+      "title": "12.10 — Instalar iluminación",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.10-F01"
+      ]
+    },
+    {
+      "id": "12.11",
+      "title": "12.11 — Instalar sistemas de agua",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.11-F01"
+      ]
+    },
+    {
+      "id": "12.12",
+      "title": "12.12 — Gestionar condensación y humedad",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.12-F01"
+      ]
+    },
+    {
+      "id": "12.13",
+      "title": "12.13 — Diseñar instalaciones reversibles",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.13-F01"
+      ]
+    },
+    {
+      "id": "12.14",
+      "title": "12.14 — Prevenir incendios e intoxicaciones",
+      "volume": "Vehículos habitables",
+      "status": "preliminary",
+      "version": "0.1",
+      "figures": [],
+      "pending_figures": [
+        "12.14-F01"
       ]
     }
   ]
