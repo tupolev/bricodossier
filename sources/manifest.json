@@ -1193,8 +1193,8 @@
       "id": "08.15",
       "title": "08.15 — Instalar canaletas y proteger cableado",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "08.15-F01"
@@ -1204,8 +1204,8 @@
       "id": "08.16",
       "title": "08.16 — Diagnosticar fallos eléctricos",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "08.16-F01"
