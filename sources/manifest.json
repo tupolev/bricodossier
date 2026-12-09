@@ -1699,8 +1699,8 @@
       "id": "12.10",
       "title": "12.10 — Instalar iluminación",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "12.10-F01"
@@ -1710,8 +1710,8 @@
       "id": "12.11",
       "title": "12.11 — Instalar sistemas de agua",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "12.11-F01"
