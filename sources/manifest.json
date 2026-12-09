@@ -1215,8 +1215,8 @@
       "id": "09.01",
       "title": "09.01 — Comprender la electricidad a 230 V",
       "volume": "Electricidad AC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "09.01-F01"
@@ -1226,8 +1226,8 @@
       "id": "09.02",
       "title": "09.02 — Identificar cables y conductores",
       "volume": "Electricidad AC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "09.02-F01"
