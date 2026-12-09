@@ -796,8 +796,8 @@
       "id": "06.01",
       "title": "06.01 — Limpiar y desengrasar",
       "volume": "Pintura y tratamiento de superficies",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "06.01-F01",
@@ -808,8 +808,8 @@
       "id": "06.02",
       "title": "06.02 — Eliminar pintura antigua",
       "volume": "Pintura y tratamiento de superficies",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "06.02-F01"
