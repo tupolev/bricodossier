@@ -1677,8 +1677,8 @@
       "id": "12.08",
       "title": "12.08 — Instalar sistemas solares",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "12.08-F01"
@@ -1688,8 +1688,8 @@
       "id": "12.09",
       "title": "12.09 — Instalar sistemas de almacenamiento energético",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "12.09-F01"
