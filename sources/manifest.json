@@ -1259,8 +1259,8 @@
       "id": "09.05",
       "title": "09.05 — Seleccionar enchufes y alargadores",
       "volume": "Electricidad AC",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "09.05-F01"
@@ -1270,8 +1270,8 @@
       "id": "09.06",
       "title": "09.06 — Calcular cargas y consumos",
       "volume": "Electricidad AC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "09.06-F01"
