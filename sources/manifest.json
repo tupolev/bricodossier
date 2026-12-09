@@ -1061,8 +1061,8 @@
       "id": "08.03",
       "title": "08.03 — Dimensionar cables",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "08.03-F01"
@@ -1072,8 +1072,8 @@
       "id": "08.04",
       "title": "08.04 — Cortar y pelar cables",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "08.04-F01"
