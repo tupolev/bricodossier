@@ -1523,8 +1523,8 @@
       "id": "11.07",
       "title": "11.07 — Instalar accesorios exteriores",
       "volume": "Carrocería y accesorios",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "11.07-F01"
@@ -1534,8 +1534,8 @@
       "id": "11.08",
       "title": "11.08 — Instalar bacas y soportes",
       "volume": "Carrocería y accesorios",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "11.08-F01"
