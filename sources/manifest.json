@@ -1149,8 +1149,8 @@
       "id": "08.11",
       "title": "08.11 — Instalar interruptores y relés",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "08.11-F01"
@@ -1160,8 +1160,8 @@
       "id": "08.12",
       "title": "08.12 — Distribuir alimentación eléctrica",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "08.12-F01"
