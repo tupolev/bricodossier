@@ -1105,8 +1105,8 @@
       "id": "08.07",
       "title": "08.07 — Soldar con estaño",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "08.07-F01"
@@ -1116,8 +1116,8 @@
       "id": "08.08",
       "title": "08.08 — Aislar conexiones",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "08.08-F01"
