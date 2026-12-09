@@ -1457,8 +1457,8 @@
       "id": "11.01",
       "title": "11.01 — Identificar elementos de carrocería",
       "volume": "Carrocería y accesorios",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "11.01-F01"
@@ -1468,8 +1468,8 @@
       "id": "11.02",
       "title": "11.02 — Desmontar revestimientos interiores",
       "volume": "Carrocería y accesorios",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "11.02-F01"
