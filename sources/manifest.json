@@ -422,8 +422,8 @@
       "id": "03.12",
       "title": "03.12 — Moldear mediante calor",
       "volume": "Mecanizado y transformación",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "03.12-F01",
@@ -436,8 +436,8 @@
       "id": "03.13",
       "title": "03.13 — Reparar agujeros y deformaciones",
       "volume": "Mecanizado y transformación",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "03.13-F01",
