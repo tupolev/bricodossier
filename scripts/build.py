@@ -49,6 +49,7 @@ def link_text(paragraph):
 def render_chapter(chapter, neighbors):
     ident = chapter["id"]
     source = (SRC / "chapters" / f"{ident}.md").read_text(encoding="utf-8")
+    expanded = chapter["status"] == "expanded"
     used, pending, sections, blocks = [], [], [], []
     for block in re.split(r"\n[ \t]*\n", source.strip()):
         image = re.fullmatch(r"!\[(.*?)\]\(\.\./figures/([\w.-]+\.svg)\)", block)
@@ -67,6 +68,8 @@ def render_chapter(chapter, neighbors):
             if not reference.startswith(ident + "-"):
                 raise ValueError(f"{ident}: mismatched figure {reference}")
             pending.append(reference)
+            if expanded:
+                continue
             blocks.append(
                 f'<p class="figure-pending">{ESC(caption)} '
                 '<span>Ilustración pendiente.</span></p>')
@@ -90,18 +93,28 @@ def render_chapter(chapter, neighbors):
     toc = "".join(f'<li><a href="#{anchor}">{ESC(heading)}</a></li>' for anchor, heading in sections)
     adjacent = "".join(f'<a href="{other["id"]}.html">{ESC(label)} · {ESC(other["title"])}</a>'
                        for label, other in neighbors if other)
+    notice = ('<p class="notice"><strong>Texto ampliado.</strong> Ilustraciones en preparación.</p>'
+              if expanded else NOTICE)
     body = (f'<p><a href="../index.html">← Índice</a></p><h1>{ESC(chapter["title"])}</h1>'
             f'<p class="version">{ESC(chapter["volume"])} · Maestro v{ESC(chapter["version"])}</p>'
-            f'{NOTICE}<nav aria-label="Contenido"><details><summary>Contenido del capítulo</summary>'
+            f'{notice}<nav aria-label="Contenido"><details><summary>Contenido del capítulo</summary>'
             f'<ol class="contents">{toc}</ol></details></nav>{"".join(blocks)}'
             f'<nav class="adjacent" aria-label="Capítulos contiguos">{adjacent}</nav>')
     return page(chapter["title"], body, "../")
 
 
 def render_index(volumes, chapter_count, total_chapters, figures, pending, date):
+    expanded = [chapter for rows in volumes.values() for chapter in rows
+                if chapter["status"] == "expanded"]
+    expanded_links = ", ".join(
+        f'<a href="chapters/{chapter["id"]}.html">{ESC(chapter["title"])}</a>'
+        for chapter in expanded
+    )
     parts = [
         "<h1>Enciclopedia práctica del bricolaje</h1>",
-        NOTICE,
+        '<p class="notice"><strong>Edición en desarrollo.</strong> El catálogo reúne borradores '
+        'breves. Los capítulos con texto ampliado figuran aquí a medida que se revisan.</p>',
+        f"<p>Texto ampliado · {expanded_links}</p>" if expanded_links else "",
         f"<p>{chapter_count} de {total_chapters} capítulos disponibles · "
         f"{figures} ilustraciones disponibles y {pending} por completar en esta edición · "
         f"Actualización: {ESC(date)}.</p>",
