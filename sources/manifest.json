@@ -1171,8 +1171,8 @@
       "id": "08.13",
       "title": "08.13 — Convertir tensiones DC-DC",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "08.13-F01"
@@ -1182,8 +1182,8 @@
       "id": "08.14",
       "title": "08.14 — Instalar baterías y sistemas de carga",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "08.14-F01"
