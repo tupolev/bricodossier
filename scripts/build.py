@@ -93,7 +93,8 @@ def render_chapter(chapter, neighbors):
     toc = "".join(f'<li><a href="#{anchor}">{ESC(heading)}</a></li>' for anchor, heading in sections)
     adjacent = "".join(f'<a href="{other["id"]}.html">{ESC(label)} · {ESC(other["title"])}</a>'
                        for label, other in neighbors if other)
-    notice = ('<p class="notice"><strong>Texto ampliado.</strong> Ilustraciones en preparación.</p>'
+    artwork_status = "Ilustraciones en preparación." if pending else "Ilustraciones disponibles."
+    notice = (f'<p class="notice"><strong>Texto ampliado.</strong> {artwork_status}</p>'
               if expanded else NOTICE)
     body = (f'<p><a href="../index.html">← Índice</a></p><h1>{ESC(chapter["title"])}</h1>'
             f'<p class="version">{ESC(chapter["volume"])} · Maestro v{ESC(chapter["version"])}</p>'
