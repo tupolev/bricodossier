@@ -1039,8 +1039,8 @@
       "id": "08.01",
       "title": "08.01 — Comprender voltaje, corriente, potencia y resistencia",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "08.01-F01"
@@ -1050,8 +1050,8 @@
       "id": "08.02",
       "title": "08.02 — Medir con un multímetro",
       "volume": "Electricidad DC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "08.02-F01"
