@@ -628,8 +628,8 @@
       "id": "05.01",
       "title": "05.01 — Preparar superficies para pegar",
       "volume": "Adhesivos y sellado",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "05.01-F01",
@@ -642,8 +642,8 @@
       "id": "05.02",
       "title": "05.02 — Pegar con cianoacrilato",
       "volume": "Adhesivos y sellado",
-      "status": "preliminary",
-      "version": "0.3",
+      "status": "expanded",
+      "version": "0.4",
       "figures": [],
       "pending_figures": [
         "05.02-F01",
