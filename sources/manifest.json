@@ -516,8 +516,8 @@
       "id": "04.05",
       "title": "04.05 — Instalar tacos y anclajes",
       "volume": "Uniones y fijaciones mecánicas",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "04.05-F01",
@@ -530,8 +530,8 @@
       "id": "04.06",
       "title": "04.06 — Instalar insertos roscados",
       "volume": "Uniones y fijaciones mecánicas",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "04.06-F01",
