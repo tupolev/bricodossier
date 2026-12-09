@@ -1347,8 +1347,8 @@
       "id": "10.05",
       "title": "10.05 — Lubricar mecanismos",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "10.05-F01"
@@ -1358,8 +1358,8 @@
       "id": "10.06",
       "title": "10.06 — Limpiar componentes mecánicos",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "10.06-F01"
