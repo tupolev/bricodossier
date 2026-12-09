@@ -1325,8 +1325,8 @@
       "id": "10.03",
       "title": "10.03 — Desmontar y montar componentes",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "10.03-F01"
@@ -1336,8 +1336,8 @@
       "id": "10.04",
       "title": "10.04 — Trabajar con tornillería automotriz",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "10.04-F01"
