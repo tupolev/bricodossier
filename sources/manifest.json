@@ -1237,8 +1237,8 @@
       "id": "09.03",
       "title": "09.03 — Comprender la toma de tierra",
       "volume": "Electricidad AC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "09.03-F01"
@@ -1248,8 +1248,8 @@
       "id": "09.04",
       "title": "09.04 — Comprender las protecciones eléctricas",
       "volume": "Electricidad AC",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "09.04-F01"
