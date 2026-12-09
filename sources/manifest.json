@@ -1413,8 +1413,8 @@
       "id": "10.11",
       "title": "10.11 — Trabajar con juntas y retenes",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "10.11-F01"
@@ -1424,8 +1424,8 @@
       "id": "10.12",
       "title": "10.12 — Diagnosticar fugas, ruidos y vibraciones",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "10.12-F01"
