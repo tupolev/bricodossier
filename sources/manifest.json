@@ -863,8 +863,8 @@
       "id": "06.07",
       "title": "06.07 — Pintar con brocha y rodillo",
       "volume": "Pintura y tratamiento de superficies",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "06.07-F01"
@@ -874,8 +874,8 @@
       "id": "06.08",
       "title": "06.08 — Pintar con aerosol",
       "volume": "Pintura y tratamiento de superficies",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "06.08-F01"
