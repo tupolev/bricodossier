@@ -819,8 +819,8 @@
       "id": "06.03",
       "title": "06.03 — Eliminar óxido",
       "volume": "Pintura y tratamiento de superficies",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "06.03-F01"
@@ -830,8 +830,8 @@
       "id": "06.04",
       "title": "06.04 — Enmascarar",
       "volume": "Pintura y tratamiento de superficies",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "06.04-F01"
