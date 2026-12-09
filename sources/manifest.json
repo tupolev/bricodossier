@@ -768,8 +768,8 @@
       "id": "05.11",
       "title": "05.11 — Rellenar grietas y reconstruir piezas",
       "volume": "Adhesivos y sellado",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "05.11-F01",
@@ -782,8 +782,8 @@
       "id": "05.12",
       "title": "05.12 — Despegar y eliminar residuos",
       "volume": "Adhesivos y sellado",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "05.12-F01",
