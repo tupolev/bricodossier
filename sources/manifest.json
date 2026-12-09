@@ -984,8 +984,8 @@
       "id": "07.06",
       "title": "07.06 — Instalar puertas y tapas",
       "volume": "Carpintería y estructuras",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "07.06-F01"
@@ -995,8 +995,8 @@
       "id": "07.07",
       "title": "07.07 — Instalar guías y mecanismos deslizantes",
       "volume": "Carpintería y estructuras",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "07.07-F01"
