@@ -1391,8 +1391,8 @@
       "id": "10.09",
       "title": "10.09 — Revisar correas y manguitos",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "10.09-F01"
@@ -1402,8 +1402,8 @@
       "id": "10.10",
       "title": "10.10 — Revisar ruedas y neumáticos",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "10.10-F01"
