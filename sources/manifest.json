@@ -929,8 +929,8 @@
       "id": "07.01",
       "title": "07.01 — Diseñar y dimensionar estructuras",
       "volume": "Carpintería y estructuras",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "07.01-F01"
@@ -940,8 +940,8 @@
       "id": "07.02",
       "title": "07.02 — Construir marcos y bastidores",
       "volume": "Carpintería y estructuras",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "07.02-F01"
@@ -951,8 +951,8 @@
       "id": "07.03",
       "title": "07.03 — Unir tableros",
       "volume": "Carpintería y estructuras",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "07.03-F01"
