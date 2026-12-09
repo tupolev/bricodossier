@@ -1633,8 +1633,8 @@
       "id": "12.04",
       "title": "12.04 — Instalar mobiliario",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "12.04-F01"
@@ -1644,8 +1644,8 @@
       "id": "12.05",
       "title": "12.05 — Asegurar cargas y objetos",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "12.05-F01"
