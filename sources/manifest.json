@@ -907,8 +907,8 @@
       "id": "06.11",
       "title": "06.11 — Proteger contra la corrosión",
       "volume": "Pintura y tratamiento de superficies",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "06.11-F01"
@@ -918,8 +918,8 @@
       "id": "06.12",
       "title": "06.12 — Corregir defectos de pintura",
       "volume": "Pintura y tratamiento de superficies",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "06.12-F01"
