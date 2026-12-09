@@ -1545,8 +1545,8 @@
       "id": "11.09",
       "title": "11.09 — Instalar cámaras, antenas y sensores",
       "volume": "Carrocería y accesorios",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "11.09-F01"
@@ -1556,8 +1556,8 @@
       "id": "11.10",
       "title": "11.10 — Reparar daños superficiales",
       "volume": "Carrocería y accesorios",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "11.10-F01"
