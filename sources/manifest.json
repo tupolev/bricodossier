@@ -1721,8 +1721,8 @@
       "id": "12.12",
       "title": "12.12 — Gestionar condensación y humedad",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "12.12-F01"
@@ -1732,8 +1732,8 @@
       "id": "12.13",
       "title": "12.13 — Diseñar instalaciones reversibles",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "12.13-F01"
@@ -1743,8 +1743,8 @@
       "id": "12.14",
       "title": "12.14 — Prevenir incendios e intoxicaciones",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "12.14-F01"
