@@ -268,8 +268,8 @@
       "id": "03.01",
       "title": "03.01 — Cortar",
       "volume": "Mecanizado y transformación",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "03.01-F01",
@@ -282,8 +282,8 @@
       "id": "03.02",
       "title": "03.02 — Serrar",
       "volume": "Mecanizado y transformación",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "03.02-F01",
