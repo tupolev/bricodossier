@@ -1281,8 +1281,8 @@
       "id": "09.07",
       "title": "09.07 — Utilizar inversores y estaciones de energía",
       "volume": "Electricidad AC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "09.07-F01"
@@ -1292,8 +1292,8 @@
       "id": "09.08",
       "title": "09.08 — Identificar trabajos reservados a profesionales",
       "volume": "Electricidad AC",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "09.08-F01"
