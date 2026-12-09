@@ -1369,8 +1369,8 @@
       "id": "10.07",
       "title": "10.07 — Revisar y sustituir fluidos",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "10.07-F01"
@@ -1380,8 +1380,8 @@
       "id": "10.08",
       "title": "10.08 — Sustituir filtros",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "10.08-F01"
