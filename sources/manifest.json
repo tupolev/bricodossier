@@ -394,8 +394,8 @@
       "id": "03.10",
       "title": "03.10 — Doblar y curvar",
       "volume": "Mecanizado y transformación",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "03.10-F01",
@@ -408,8 +408,8 @@
       "id": "03.11",
       "title": "03.11 — Roscar",
       "volume": "Mecanizado y transformación",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "03.11-F01",
