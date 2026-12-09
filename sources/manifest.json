@@ -656,8 +656,8 @@
       "id": "05.03",
       "title": "05.03 — Pegar con epoxy bicomponente",
       "volume": "Adhesivos y sellado",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "05.03-F01",
@@ -670,8 +670,8 @@
       "id": "05.04",
       "title": "05.04 — Pegar con adhesivos de contacto",
       "volume": "Adhesivos y sellado",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "05.04-F01",
