@@ -1655,8 +1655,8 @@
       "id": "12.06",
       "title": "12.06 — Instalar sistemas de ventilación",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "12.06-F01"
@@ -1666,8 +1666,8 @@
       "id": "12.07",
       "title": "12.07 — Instalar sistemas de calefacción",
       "volume": "Vehículos habitables",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "12.07-F01"
