@@ -1303,8 +1303,8 @@
       "id": "10.01",
       "title": "10.01 — Identificar los sistemas de un vehículo",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.1",
+      "status": "expanded",
+      "version": "0.2",
       "figures": [],
       "pending_figures": [
         "10.01-F01"
@@ -1314,8 +1314,8 @@
       "id": "10.02",
       "title": "10.02 — Elevar y asegurar un vehículo",
       "volume": "Mecánica automotriz",
-      "status": "preliminary",
-      "version": "0.2",
+      "status": "expanded",
+      "version": "0.3",
       "figures": [],
       "pending_figures": [
         "10.02-F01"
