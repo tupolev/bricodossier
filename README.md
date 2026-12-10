@@ -1,11 +1,7 @@
-# Bricodossier
+# Bricodossier · Libro I / La casa
 
-Edición preliminar de lectura de la enciclopedia de bricolaje. El sitio reúne 142 de los 178 capítulos previstos, correspondientes a los volúmenes 01–12. Los textos tienen revisión técnica documental. La producción gráfica y la revisión final de publicación siguen en preparación.
+Edición progresiva de una obra de consulta y aprendizaje sobre la tecnología doméstica. [Leer en GitHub Pages](https://tupolev.github.io/bricodossier/).
 
-- `sources/chapters/`: copias de lectura en Markdown. Los maestros editoriales se conservan en Google Drive.
-- `sources/figures/`: ilustraciones del piloto disponibles.
-- `sources/manifest.json`: capítulos, versiones y estados de las ilustraciones.
-- `scripts/build.py`: generador estático sin dependencias externas.
-- `docs/`: salida para GitHub Pages.
+Los originales de esta edición están en [libro-i/](libro-i/). GitHub Pages sirve el HTML de [docs/](docs/).
 
-Regenera el sitio con `python3 scripts/build.py`. El generador comprueba los doce apartados de cada capítulo y coteja las figuras con el manifiesto. Las figuras pendientes se señalan en su posición. Los trabajos especializados requieren documentación aplicable y personal competente.
+Para regenerar la edición, instala `libro-i/requirements.txt` en un entorno de Python 3 y ejecuta `python3 libro-i/generar.py` desde la raíz. Incluye en el mismo commit los cambios de Markdown y HTML.
