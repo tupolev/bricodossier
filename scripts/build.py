@@ -107,15 +107,16 @@ def render_chapter(chapter, neighbors):
 def render_index(volumes, chapter_count, total_chapters, figures, pending, date):
     expanded = [chapter for rows in volumes.values() for chapter in rows
                 if chapter["status"] == "expanded"]
-    expanded_links = ", ".join(
-        f'<a href="chapters/{chapter["id"]}.html">{ESC(chapter["title"])}</a>'
+    expanded_links = "".join(
+        f'<li><a href="chapters/{chapter["id"]}.html">{ESC(chapter["title"])}</a></li>'
         for chapter in expanded
     )
     parts = [
         "<h1>Enciclopedia práctica del bricolaje</h1>",
         '<p class="notice"><strong>Edición en desarrollo.</strong> El catálogo reúne borradores '
         'breves. Los capítulos con texto ampliado figuran aquí a medida que se revisan.</p>',
-        f"<p>Texto ampliado · {expanded_links}</p>" if expanded_links else "",
+        f'<section aria-labelledby="expanded-title"><h2 id="expanded-title">Texto ampliado</h2>'
+        f"<ul>{expanded_links}</ul></section>" if expanded_links else "",
         f"<p>{chapter_count} de {total_chapters} capítulos disponibles · "
         f"{figures} ilustraciones disponibles y {pending} por completar en esta edición · "
         f"Actualización: {ESC(date)}.</p>",
