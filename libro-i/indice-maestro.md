@@ -661,7 +661,7 @@ La copia disponible se interrumpe dentro del capítulo 35. Los títulos y las se
 
 ## 48. Tornillería
 
-Piloto de Tornillería en preparación. La estructura interna de esta primera entrega es provisional.
+[Piloto de Tornillería](48-tornilleria.html). La estructura interna de esta primera entrega es provisional.
 
 # Parte V. Disciplinas del bricolaje
 

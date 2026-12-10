@@ -14,7 +14,7 @@ DOCS = ROOT.parent / "docs"
 def render(source, destination):
     content = source.read_text(encoding="utf-8")
     title = re.search(r"^# (.+)$", content, re.MULTILINE).group(1)
-    body = markdown.markdown(content, extensions=["tables", "toc"])
+    body = markdown.markdown(content, extensions=["tables", "toc", "attr_list"])
     home = '<a href="index.html">Bricodossier · La casa</a>'
     destination.write_text(
         f"""<!doctype html>
