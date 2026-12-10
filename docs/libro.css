@@ -12,3 +12,33 @@ a { color: #184a55; text-underline-offset: .15em; overflow-wrap: anywhere; }
 a:focus-visible { outline: 2px solid #184a55; outline-offset: .2em; }
 table { display: block; overflow-x: auto; border-collapse: collapse; }
 th, td { padding: .45rem .7rem; border: 1px solid #d5cfbc; text-align: left; }
+
+.panel-figuras {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1.15rem;
+  margin: 1.3rem 0 .45rem;
+}
+.figura-foto {
+  margin: 0;
+  min-width: 0;
+}
+.figura-foto img, .figura-foto svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .22rem;
+}
+.figura-foto img {
+  max-height: 23rem;
+  object-fit: contain;
+  background: #fffdf7;
+}
+.figura-foto figcaption {
+  font-size: .92rem;
+  line-height: 1.45;
+  margin-top: .45rem;
+}
+.figura-foto:has(svg) {
+  grid-column: 1 / -1;
+}
