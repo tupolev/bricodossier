@@ -1,7 +1,7 @@
 # Bricodossier · Libro I / La casa
 
-Edición progresiva de una obra de consulta y aprendizaje sobre la tecnología doméstica. [Leer en GitHub Pages](https://tupolev.github.io/bricodossier/).
+Este repositorio publica la edición web de una obra de consulta y aprendizaje sobre la tecnología doméstica.
 
-Los originales de esta edición están en [libro-i/](libro-i/). GitHub Pages sirve el HTML de [docs/](docs/).
+[Leer en GitHub Pages](https://tupolev.github.io/bricodossier/).
 
-Para regenerar la edición, instala `libro-i/requirements.txt` en un entorno de Python 3 y ejecuta `python3 libro-i/generar.py` desde la raíz. Incluye en el mismo commit los cambios de Markdown y HTML.
+La rama `main` contiene la edición de publicación en `docs/`. Los originales editoriales y las plantillas se gestionan en el espacio de trabajo de Google Drive.
