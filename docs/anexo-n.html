@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anexo N. Símbolos técnicos y eléctricos · Bricodossier</title>
+  <link rel="stylesheet" href="libro.css">
+</head>
+<body>
+  <header><a href="index.html">Bricodossier · La casa</a></header>
+  <main>
+<h1 id="anexo-n-simbolos-tecnicos-y-electricos">Anexo N. Símbolos técnicos y eléctricos</h1>
+<p>Lee la leyenda antes de interpretar el dibujo. Un símbolo representa la función o el convenio del plano. La posición física, el cableado, el tamaño y los valores del componente se verifican en otros documentos. En instalaciones fijas, un símbolo tampoco verifica que una parte esté desenergizada.<sup id="fnref:iec"><a class="footnote-ref" href="#fn:iec">1</a></sup></p>
+<h2 id="planos-cotas-y-tolerancias">Planos, cotas y tolerancias</h2>
+<table>
+<thead>
+<tr>
+<th>Marca o representación</th>
+<th>Qué suele indicar</th>
+<th>Qué compruebas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ø</td>
+<td>Diámetro</td>
+<td>Si corresponde a taladro, eje o circunferencia</td>
+</tr>
+<tr>
+<td>R</td>
+<td>Radio</td>
+<td>Si se mide interior, exterior o al eje</td>
+</tr>
+<tr>
+<td>±</td>
+<td>Desviación bilateral permitida</td>
+<td>Unidad y referencia nominal</td>
+</tr>
+<tr>
+<td>°</td>
+<td>Ángulo</td>
+<td>Origen y sentido de medida</td>
+</tr>
+<tr>
+<td>1:50</td>
+<td>Escala de dibujo</td>
+<td>Tamaño real de impresión y cotas escritas</td>
+</tr>
+<tr>
+<td>A–A</td>
+<td>Identificación de corte o sección</td>
+<td>Línea de corte, flechas y vista correspondiente</td>
+</tr>
+<tr>
+<td>Línea de trazos</td>
+<td>Arista o elemento oculto según convención</td>
+<td>Leyenda y plano asociado</td>
+</tr>
+<tr>
+<td>Línea de eje</td>
+<td>Referencia de simetría o trazado</td>
+<td>Qué cotas parten de ella</td>
+</tr>
+<tr>
+<td>Nivel ±0,00</td>
+<td>Origen altimétrico del documento</td>
+<td>Si es nivel de acabado, estructura u otra referencia</td>
+</tr>
+</tbody>
+</table>
+<h2 id="lectura-basica-de-esquemas-electricos">Lectura básica de esquemas eléctricos</h2>
+<p>Los dibujos siguientes son ejemplos simplificados de lectura, sin función de plano de montaje.</p>
+<figure class="figura-foto">
+<svg role="img" aria-labelledby="n-simbolos-title" viewBox="0 0 720 120" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;background:#fffdf7">
+<title id="n-simbolos-title">Cuatro símbolos esquemáticos básicos: unión de conductores, interruptor abierto, resistencia rectangular y tierra</title>
+<g fill="none" stroke="#203745" stroke-width="4">
+<path d="M25 42h110M80 20v58"/><circle cx="80" cy="42" r="5" fill="#203745"/>
+<path d="M180 55h34m66 0h34m-87-1 48-25"/><circle cx="220" cy="55" r="5"/><circle cx="280" cy="55" r="5"/>
+<path d="M356 50h26m76 0h26"/><rect x="382" y="39" width="76" height="22"/>
+<path d="M610 20v31m-30 0h60m-49 10h38m-29 10h20"/>
+</g>
+<g fill="#203745" font-size="17" font-family="system-ui,sans-serif" text-anchor="middle">
+<text x="80" y="104">Unión</text><text x="248" y="104">Interruptor abierto</text><text x="420" y="104">Resistencia</text><text x="610" y="104">Tierra</text>
+</g>
+</svg>
+<figcaption>Representaciones conceptuales. Consulta la leyenda de la instalación y la referencia de sus símbolos.</figcaption>
+</figure>
+
+<table>
+<thead>
+<tr>
+<th>Marca</th>
+<th>Lectura habitual</th>
+<th>Límite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Punto en la unión de líneas</td>
+<td>Conductores eléctricamente unidos</td>
+<td>Confirma el convenio del esquema</td>
+</tr>
+<tr>
+<td>Cruce sin punto</td>
+<td>Conductores que se cruzan sin unir en muchos esquemas</td>
+<td>Puede usarse otra convención</td>
+</tr>
+<tr>
+<td>L / N</td>
+<td>Fase / neutro en el contexto previsto</td>
+<td>Verificación real por personal cualificado</td>
+</tr>
+<tr>
+<td>PE</td>
+<td>Conductor de protección</td>
+<td>Función distinta de la de neutro</td>
+</tr>
+<tr>
+<td>AC / DC</td>
+<td>Estado o equipo de corriente alterna / continua</td>
+<td>Comprueba placa, polaridad y tensión asignada</td>
+</tr>
+<tr>
+<td>IP</td>
+<td>Grado de protección de envolvente</td>
+<td>Los dígitos describen protecciones concretas, según la norma</td>
+</tr>
+</tbody>
+</table>
+<h2 id="notas">Notas</h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:iec">
+<p><a href="https://webstore.iec.ch/en/publication/2723">IEC, base de símbolos gráficos IEC 60617</a>. Véanse <a href="01-fundamentos-de-construccion.html#19-interpretacion-de-planos">Fundamentos de construcción, lectura de planos</a> y <a href="72-electricidad-domestica.html">Electricidad doméstica</a>.&#160;<a class="footnote-backref" href="#fnref:iec" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+  </main>
+</body>
+</html>
