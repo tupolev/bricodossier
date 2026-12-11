@@ -10,7 +10,7 @@
   <header><a href="index.html">Bricodossier · La casa</a></header>
   <main>
 <h1 id="11-instalaciones-auxiliares-y-comunicaciones">11. Instalaciones auxiliares y comunicaciones</h1>
-<p><strong>CASA-01.11 · Edición 1.0</strong></p>
+<p><strong>CASA-01.11 · Edición 1.1</strong></p>
 <p>La vivienda puede tener redes de telefonía, datos, televisión y control. Algunas son propias de la vivienda y otras forman parte de una instalación común. Para identificar un fallo, distingue el servicio, el medio físico y el equipo que lo termina. Un conector que encaja no garantiza que transporte la señal esperada.</p>
 <div class="toc">
 <ul>
@@ -24,6 +24,7 @@
 <li><a href="#117-domotica">11.7. Domótica</a></li>
 <li><a href="#118-detectores-de-humo-co-y-fugas">11.8. Detectores de humo, CO y fugas</a></li>
 <li><a href="#119-canalizaciones-tecnicas">11.9. Canalizaciones técnicas</a></li>
+<li><a href="#caso-trabajado-una-toma-funciona-mas-despacio-que-las-demas">Caso trabajado. Una toma funciona más despacio que las demás</a></li>
 <li><a href="#notas">Notas</a></li>
 </ul>
 </li>
@@ -31,33 +32,40 @@
 </div>
 <h2 id="111-telefonia">11.1. Telefonía</h2>
 <p>Una toma telefónica tradicional puede estar conectada a un par de cobre. En instalaciones sobre fibra, el teléfono analógico puede recibir servicio a través de una salida del router o de otro adaptador. La toma de pared puede haber quedado sin servicio tras el cambio. Identifica el puerto según las etiquetas y la documentación del operador. Si una línea depende del router y de su alimentación, comprueba cómo se comportan el servicio y los equipos de aviso en caso de corte eléctrico.<sup id="fnref:ict"><a class="footnote-ref" href="#fn:ict">1</a></sup></p>
+<p>Antes de intervenir, identifica dónde se origina el servicio. Un teléfono conectado a la salida TEL del router depende de la alimentación de ese equipo y, si la fibra acaba en una unidad externa, también de la de esa unidad. Si el mismo auricular funciona con un cable corto en TEL pero falla en la toma de otra habitación, la avería pertenece al tramo interior o a su conexión. Conviene fotografiar el reparto antes de desconectar nada y localizar la demarcación con la red del operador.</p>
 <div class="panel-figuras"><figure class="figura-foto"><img src="assets/11-instalaciones-auxiliares-y-comunicaciones/telefono.jpg" width="358" height="333" loading="lazy" decoding="async" alt="Placa de superficie con dos tipos de toma telefónica, señalados en el original."><figcaption>Ejemplo de toma telefónica con conexión modular y toma de un sistema anterior.</figcaption></figure></div>
 
 <p><em>Crédito de la fotografía</em> <sup id="fnref:foto-telefono"><a class="footnote-ref" href="#fn:foto-telefono">2</a></sup></p>
 <h2 id="112-redes-ethernet">11.2. Redes Ethernet</h2>
 <p>Un enlace fijo suele ir desde un panel o punto de distribución hasta una toma de pared. Un latiguillo une la toma a un equipo, conmutador o router. El conector modular 8P8C se conoce comúnmente como RJ45. La prestación depende del enlace completo, incluidas terminaciones, conectores y latiguillos. Para localizar un fallo, prueba con un cable conocido, observa si el equipo negocia enlace y compara con otra toma. Si hay enlace pero no acceso a internet, comprueba por separado la red local y el servicio del operador.</p>
+<p>Un comprobador elemental puede indicar continuidad en los ocho contactos aunque dos conductores que deberían estar trenzados entre sí pertenezcan a pares distintos. El defecto suele aparecer cuando el enlace intenta transmitir a más velocidad. El mapa de hilos con detección de pares divididos ayuda a localizarlo. Para acreditar una categoría de cableado se necesitan, además, mediciones de transmisión acordes con esa categoría. Un enlace negociado a 100 Mb/s, por sí solo, también puede explicarse por un puerto limitado o un latiguillo defectuoso.<sup id="fnref:r20-11a"><a class="footnote-ref" href="#fn:r20-11a">13</a></sup></p>
 <div class="panel-figuras"><figure class="figura-foto"><img src="assets/11-instalaciones-auxiliares-y-comunicaciones/ethernet.jpg" width="840" height="564" loading="lazy" decoding="async" alt="Panel de conexiones con latiguillos al frente y pares terminados en la parte posterior."><figcaption>Panel mural de seis puertos Ethernet. La cubierta se ha retirado para mostrar las terminaciones.</figcaption></figure></div>
 
 <p><em>Crédito de la fotografía</em> <sup id="fnref:foto-ethernet"><a class="footnote-ref" href="#fn:foto-ethernet">3</a></sup></p>
 <h2 id="113-fibra-optica">11.3. Fibra óptica</h2>
 <p>La fibra lleva señales luminosas. El terminal óptico, separado o integrado en el router, convierte esa señal para el equipo de usuario. Distingue la roseta óptica del puerto Ethernet cercano. Respeta el tipo de conector y el radio de curvatura especificado. Evita mirar el extremo de una fibra o tocar su cara pulida. Si el latiguillo o el conector está dañado, consulta al operador para sustituirlo con la referencia correcta.<sup id="fnref:fibra"><a class="footnote-ref" href="#fn:fibra">4</a></sup></p>
+<p>La fibra, la terminación óptica y el equipo que convierte la señal son tres puntos de diagnóstico distintos. Para el usuario son útiles los estados de los pilotos según la documentación del equipo, una fotografía del recorrido y la hora del fallo. Una curva cerrada tras un mueble puede introducir pérdidas sin romper la cubierta, por lo que se respeta el radio del fabricante en todo el recorrido. Los conectores se mantienen tapados cuando están fuera de servicio. Nunca se mira dentro de una fibra ni se comprueba su emisión a ojo.</p>
 <div class="panel-figuras"><figure class="figura-foto"><img src="assets/11-instalaciones-auxiliares-y-comunicaciones/fibra.jpg" width="840" height="650" loading="lazy" decoding="async" alt="Latiguillo blanco enrollado, con conectores ópticos verdes en ambos extremos."><figcaption>Latiguillo de fibra con conectores SC/APC. El extremo debe manejarse según las instrucciones del operador.</figcaption></figure></div>
 
 <p><em>Crédito de la fotografía</em> <sup id="fnref:foto-fibra"><a class="footnote-ref" href="#fn:foto-fibra">5</a></sup></p>
 <h2 id="114-antenas-y-cable-coaxial">11.4. Antenas y cable coaxial</h2>
 <p>El coaxial tiene un conductor central rodeado por dieléctrico y blindaje. En vivienda puede formar parte de una red de televisión terrestre, satélite o cable, según la instalación. Una roseta puede ofrecer varias salidas. Verifica qué salida y latiguillo corresponden al equipo. Si fallan varias viviendas o tomas, registra el alcance antes de intervenir en la distribución común. Los trabajos en antenas o zonas elevadas requieren acceso seguro y coordinación.<sup id="fnref2:ict"><a class="footnote-ref" href="#fn:ict">1</a></sup></p>
+<p>El coaxial conserva su geometría desde el vivo hasta la pantalla. Un filamento de la malla que toque el conductor central puede provocar un cortocircuito. Un reparto añade pérdidas, y dos ramas que comparten entrada pueden comportarse de forma distinta según la longitud y sus conectores. Ante el fallo en una sola habitación, intercambia primero el latiguillo con uno que funcione. Si todas las tomas fallan a la vez, adquieren más peso la alimentación del amplificador y los elementos comunes de cabecera.</p>
 <div class="panel-figuras"><figure class="figura-foto"><img src="assets/11-instalaciones-auxiliares-y-comunicaciones/coaxial.jpg" width="448" height="320" loading="lazy" decoding="async" alt="Extremo de un cable blanco con conector metálico roscado."><figcaption>Cable coaxial con conector roscado de tipo F.</figcaption></figure></div>
 
 <p><em>Crédito de la fotografía</em> <sup id="fnref:foto-coaxial"><a class="footnote-ref" href="#fn:foto-coaxial">6</a></sup></p>
 <h2 id="115-timbres-y-porteros-automaticos">11.5. Timbres y porteros automáticos</h2>
 <p>Un timbre avisa de una llamada. Un portero puede añadir comunicación, vídeo y apertura. Los sistemas de varios hilos, bus y red de datos pueden tener terminales parecidos y funcionar de forma distinta. Antes de sustituir un aparato interior, identifica fabricante, familia y compatibilidad con el sistema del edificio. Si avisa pero no abre, informa de qué funciones fallan y si ocurre también en otras viviendas.</p>
+<p>En un portero conviene separar llamada, audio, vídeo y apertura para describir la avería. Una vivienda donde suena la llamada pero falla el audio puede tener un problema diferente de otra donde tampoco hay llamada. En acometidas comunitarias, anota si otras viviendas presentan síntomas y consulta el esquema o al mantenedor. Un bus digital puede transportar varias funciones por los mismos conductores, y los colores del terminal antiguo no bastan para identificar un sustituto compatible.</p>
 <div class="panel-figuras"><figure class="figura-foto"><img src="assets/11-instalaciones-auxiliares-y-comunicaciones/portero.jpg" width="525" height="700" loading="lazy" decoding="async" alt="Unidad exterior con rejilla de altavoz sobre una serie de botones."><figcaption>Placa exterior de un portero con altavoz y botones de llamada.</figcaption></figure></div>
 
 <p><em>Crédito de la fotografía</em> <sup id="fnref:foto-portero"><a class="footnote-ref" href="#fn:foto-portero">7</a></sup></p>
 <h2 id="116-sistemas-de-alarma">11.6. Sistemas de alarma</h2>
 <p>Una alarma reúne sensores, una central y medios de aviso. Algunos equipos tienen alimentación de respaldo o comunicación con una central receptora. Aprende en el manual qué indica cada estado y cómo se hace una prueba de usuario. Si el sistema está monitorizado, coordina las pruebas con su proveedor. Si aparecen avisos repetidos de batería, pérdida de comunicación o fallo de un sensor, registra el mensaje y solicita mantenimiento cuando corresponda.</p>
+<p>Registra por separado qué zonas detectan, cómo se señala el evento y qué ocurre si se pierde la alimentación o un enlace de comunicaciones. Una prueba de mantenimiento se realiza según el manual y, cuando hay central receptora, se coordina previamente con ella. El registro de hora, zona y estado de batería ayuda a distinguir una apertura mal alineada de fallos que afectan a varios equipos a la vez. Coloca a mano las instrucciones de prueba y de restablecimiento para quien vaya a mantener el sistema.</p>
 <h2 id="117-domotica">11.7. Domótica</h2>
 <p>Un sistema domótico combina entradas, reglas y actuadores. Un sensor puede modificar el estado de una luz, una válvula o un termostato mediante una central, por comunicación local o a través de un servicio remoto. Antes de automatizar una función, comprueba qué sucede si se corta la red o la corriente y si queda disponible un mando manual. Usa credenciales propias, actualizaciones oficiales y limita el acceso remoto a lo que realmente necesites.<sup id="fnref:incibe"><a class="footnote-ref" href="#fn:incibe">8</a></sup></p>
+<p>Una orden de cierre o apagado describe una intención. Un sensor de posición o la lectura de consumo informa sobre lo que ocurrió físicamente. Esa distinción importa si una automatización toma otra decisión a partir de ese estado. Prueba por separado la pérdida de internet, el reinicio del controlador y el retorno de la corriente. Documenta qué funciones conservan un mando local y qué estado recupera el equipo tras cada prueba.</p>
 <h2 id="118-detectores-de-humo-co-y-fugas">11.8. Detectores de humo, CO y fugas</h2>
 <table>
 <thead>
@@ -86,6 +94,7 @@
 </tbody>
 </table>
 <p>Un detector de humo y uno de CO responden a riesgos distintos. Algunos modelos declaran ambas funciones. Sigue las instrucciones propias de cada unidad y comprueba el procedimiento local de emergencia. Si se activa una alarma de CO o hay indicios de incendio, sal y avisa desde un lugar seguro. No esperes a identificar la causa dentro de la vivienda.<sup id="fnref:co"><a class="footnote-ref" href="#fn:co">9</a></sup></p>
+<p>El sensor de humo responde a partículas o aerosoles según su tecnología. El de monóxido detecta CO, y el de fuga de agua responde al líquido en su punto de detección. Por ello, cada función tiene emplazamientos y métodos de prueba propios. Registra el modelo, la fecha de puesta en servicio y la fecha de sustitución indicada. Usa el botón y la secuencia del fabricante. Una prueba acústica confirma el funcionamiento descrito en el manual y permite comprobar que la señal se oye desde las estancias relevantes.</p>
 <div class="panel-figuras"><figure class="figura-foto"><img src="assets/11-instalaciones-auxiliares-y-comunicaciones/humo.jpg" width="700" height="700" loading="lazy" decoding="async" alt="Detector redondo instalado en una superficie de techo."><figcaption>Aspecto exterior de una alarma de humo. Consulta la ubicación y el soporte admitidos por cada equipo.</figcaption></figure></div>
 
 <p><em>Crédito de la fotografía</em> <sup id="fnref:foto-humo"><a class="footnote-ref" href="#fn:foto-humo">10</a></sup></p>
@@ -120,6 +129,15 @@
 </tr>
 </tbody>
 </table>
+<p>Un plano de canalizaciones útil muestra registros accesibles, puntos de inicio y fin, diámetro interior y curvas que dificultan el tendido. Antes de pasar un cable, considera el tamaño del conector además del diámetro de la cubierta. Deja una guía de tracción cuando el recorrido y el sistema lo permitan, tapa los extremos vacantes y rotula las dos puntas de cada tramo. En España, identifica qué tramos pertenecen a la infraestructura común del edificio y consulta las condiciones de separación y uso aplicables.<sup id="fnref:r20-11b"><a class="footnote-ref" href="#fn:r20-11b">14</a></sup></p>
+<h2 id="caso-trabajado-una-toma-funciona-mas-despacio-que-las-demas">Caso trabajado. Una toma funciona más despacio que las demás</h2>
+<p>Se quiere comprobar un enlace entre el armario y el despacho. El mismo portátil negocia a 1 Gb/s al conectarlo directamente al equipo de red y a 100 Mb/s cuando usa la toma de pared.</p>
+<ol>
+<li>Repite la primera prueba con los dos latiguillos que se emplearán en el tramo fijo y con el mismo puerto del equipo de red. Anota el resultado de cada conexión.</li>
+<li>Conecta esos latiguillos a la toma y al panel. Si vuelve a negociar a 100 Mb/s, identifica físicamente el tramo y verifica el orden de hilos y los pares con un instrumento adecuado. Inspecciona ambas terminaciones con el tramo desconectado.</li>
+<li>Tras corregir un defecto identificado, verifica de nuevo el mapa, la velocidad negociada y una transferencia local. El uso de otro equipo de la misma red evita que la velocidad contratada de internet condicione la prueba.</li>
+</ol>
+<p><strong>Criterio de aceptación.</strong> Con ambos extremos capaces de 1 Gb/s, el enlace mantiene esa velocidad en las reconexiones de prueba y no registra errores anómalos durante la transferencia. Si el encargo incluye certificar una categoría, adjunta el informe del instrumento de certificación.</p>
 <h2 id="notas">Notas</h2>
 <div class="footnote">
 <hr />
@@ -159,6 +177,12 @@
 </li>
 <li id="fn:electricidad">
 <p><a href="07-instalaciones-electricas.html">Capítulo 7. Instalaciones eléctricas</a>, circuitos y canalizaciones.&#160;<a class="footnote-backref" href="#fnref:electricidad" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:r20-11a">
+<p>Fluke Networks, <a href="https://www.flukenetworks.com/support/knowledge-base/linkiq/split-pair-identification">identificación de pares divididos</a> y <a href="https://www.flukenetworks.com/blog/cabling-chronicles/wire-map-testing-it-s-not-all-about-color">alcance de la comprobación del mapa de hilos</a>.&#160;<a class="footnote-backref" href="#fnref:r20-11a" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:r20-11b">
+<p>BOE, <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834">Real Decreto 346/2011 sobre infraestructuras comunes de telecomunicaciones</a>.&#160;<a class="footnote-backref" href="#fnref:r20-11b" title="Jump back to footnote 14 in the text">&#8617;</a></p>
 </li>
 </ol>
 </div>
