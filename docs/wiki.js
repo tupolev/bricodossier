@@ -82,7 +82,7 @@ const directory = [["1. Fundamentos de construcción", "01-fundamentos-de-constr
   if (index >= 0) {
     const group = groups.find(item => item.pages.some(entry => entry.file === page));
     const trail = create('nav', '', null, {class: 'wiki-trail', 'aria-label': 'Ubicación'});
-    link('La casa', 'index.html', trail);
+    link('En casa', 'index.html', trail);
     create('span', group.name, trail);
     main.prepend(trail);
     const nav = create('nav', '', main, {class: 'wiki-chapters', 'aria-label': 'Lectura consecutiva'});
